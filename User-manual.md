@@ -2,7 +2,7 @@
 
 If a user is administrator is determined whether the user has a _hvz-admin_ role in **Keycloak**, something that only can be set in the keycloak admin console.
 
-## Update a consisting game
+## Update a existing game
 
 As a admin, one is able to update a game in registration state. Hovering a game in the view for `/game-list-view` and clicking the button _update game_, a 
 modal is shown as in the picture below:
@@ -31,8 +31,20 @@ The map loads the game map represented by a black square, mission markers repres
 
 ### Add a kill
 
-As a zombie a user is able to add a kill by clicking the button _Bite Code_. The following modal is then shown:
+If a player is part of the active game and zombie a user is able to add a kill by clicking the button _Bite Code_. The following modal is then shown:
 
 ![AddAKill](https://user-images.githubusercontent.com/47214938/227979141-2adee9b2-6f60-474d-8e34-f799e1086e14.JPG)
 
-A bite code verifying the victim has to be filled, the other fields are optional.
+A bite code verifying the victim has to be filled, the other fields are optional. If the fields with lng and lat are filled a marker is also added.
+
+### Create a new squad
+
+If a player is part of the active game and not yet part of a squad a user is able to create a new squad by clicking the _Create new squad_ button. The following modal is then shown:
+
+![CreateNewSquad](https://user-images.githubusercontent.com/47214938/227984753-48672f0f-9b6b-4763-9957-bb9421d49546.JPG)
+
+When created the player is automatically part of the squad as a ranking member. And is able to write messages in the specific squad chat.
+
+![Part of new squad](https://user-images.githubusercontent.com/47214938/227988291-a5e5e0a7-bdd1-4691-80e8-45d519bcf71d.JPG)
+
+
