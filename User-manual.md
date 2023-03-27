@@ -43,8 +43,8 @@ If a player is part of the active game and not yet part of a squad a user is abl
 
 ![CreateNewSquad](https://user-images.githubusercontent.com/47214938/227984753-48672f0f-9b6b-4763-9957-bb9421d49546.JPG)
 
-When created the player is automatically part of the squad as a ranking member. And is able to write messages in the specific squad chat.
+When created the player is automatically part of the squad as a ranking member. And is able to write messages in the specific squad chat. And is no longer able to join nor create another squad.
 
 ![Part of new squad](https://user-images.githubusercontent.com/47214938/227988291-a5e5e0a7-bdd1-4691-80e8-45d519bcf71d.JPG)
 
-
+### Join squad
