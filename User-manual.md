@@ -23,7 +23,7 @@ As default a new user is assigned a role as _hvz-user_, representing a participa
 
 ## Join a game
 
-When joining a game as an administrator by clicking the button _join game_ the same as described in **Update a consisting game** one is relocated to `game-view` and the following view:
+When joining a game as an administrator by clicking the button _join game_ the same as described in **update a existing game** one is relocated to `game-view` and the following view:
 
 ![JoinGameView](https://user-images.githubusercontent.com/47214938/227974546-7da67ca4-69f2-4249-81af-64cb2e395958.JPG)
 
@@ -48,3 +48,5 @@ When created the player is automatically part of the squad as a ranking member. 
 ![Part of new squad](https://user-images.githubusercontent.com/47214938/227988291-a5e5e0a7-bdd1-4691-80e8-45d519bcf71d.JPG)
 
 ### Join squad
+
+A player is also able to a join an already existing squad by clicking the button _join_ next to the squad name. The player is then added to the database but not as a ranking member. And can no longer join nor create a new squad, but can write specific squad messages.
