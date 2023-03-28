@@ -50,3 +50,11 @@ When created the player is automatically part of the squad as a ranking member. 
 ### Join squad
 
 A player is also able to a join an already existing squad by clicking the button _join_ next to the squad name. The player is then added to the database but not as a ranking member. And can no longer join nor create a new squad, but can write specific squad messages.
+
+#### Create squad check-in
+
+If a player is part of a squad the player is able to create a squad check-in by clicking the button _Squad check-in_. The following modal is then shown:
+
+![Squad Check-in](https://user-images.githubusercontent.com/47214938/228151425-cc88e4cd-86ed-49c8-8703-f9d17c8c85c7.JPG)
+
+After the fields lng and lat is filled the the button _Add_ is clicked the database is updated and a marker is added to the map.
