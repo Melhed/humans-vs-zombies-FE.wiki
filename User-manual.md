@@ -20,7 +20,7 @@ modal is shown as in the picture below:
 In this modal it is possible to fill the fields and update the database with the new information by clicking the modals update button.
 
 ## Edit player's state
-Admin can change the player's state new. Hovering on the _Admin Controls_ panel and clicking the button _Edit Plauer_, choose the new state
+Admin can change the player's state. Hovering on the _Admin Controls_ panel and clicking the button _Edit Plauer_, choose the new state
 for the player and click on the _Change_ button.
 as in the picture below:
 
