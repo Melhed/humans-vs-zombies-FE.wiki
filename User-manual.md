@@ -42,10 +42,7 @@ When joining a game as an administrator by clicking the button _join game_ the s
 
 ![AdminGameView](https://user-images.githubusercontent.com/44838067/228849226-fb1e299c-7fd8-4004-a8e0-0ca292397e9f.PNG)
 
-
-# Player
-
-As default a new user is assigned a role as _hvz-user_, representing a participant as a normal player.
+The map loads the game map represented by a black square, mission markers represented by by a check mark, kills represented by a skull, squad check-ins represented by a handshake.
 
 ## Join a game
 
@@ -54,6 +51,11 @@ When joining a game as an administrator by clicking the button _join game_ the s
 ![JoinGameView](https://user-images.githubusercontent.com/47214938/227974546-7da67ca4-69f2-4249-81af-64cb2e395958.JPG)
 
 The map loads the game map represented by a black square, mission markers represented by by a check mark, kills represented by a skull, squad check-ins represented by a handshake.
+
+# Player
+
+As default a new user is assigned a role as _hvz-user_, representing a participant as a normal player.
+
 
 ### Add a kill
 
