@@ -5,6 +5,7 @@ If a user is administrator is determined whether the user has a _hvz-admin_ role
 Admin can create a new game. Hovering on the _Admin Controls_ panel and clicking the button _create game_,
 a modal is shown as in the picture below:
 ![CreateGameView](https://user-images.githubusercontent.com/44838067/228838607-0f8da5b8-10f1-455f-bfc3-8577e999c3d0.PNG)
+
 ## Update a existing game
 
 As a admin, one is able to update a game in registration state. Hovering a game in the view for `/game-list-view` and clicking the button _update game_, a 
@@ -13,6 +14,15 @@ modal is shown as in the picture below:
 ![UpdateGameView](https://user-images.githubusercontent.com/47214938/227971580-73f86eec-04ab-4f05-9735-1c17bc3c12c9.JPG)
 
 In this modal it is possible to fill the fields and update the database with the new information by clicking the modals update button.
+
+## Edit player's state
+Admin can change the player's state new. Hovering on the _Admin Controls_ panel and clicking the button _Edit Plauer_, choose the new state
+for the player and click on the _Change_ button.
+as in the picture below:
+
+![EditPlayerState](https://user-images.githubusercontent.com/44838067/228842676-8a50b5fe-821f-4f34-9be2-48bc37c95c72.PNG)
+
+
 
 ## Join a game
 
