@@ -20,8 +20,7 @@ modal is shown as in the picture below:
 In this modal it is possible to fill the fields and update the database with the new information by clicking the modals update button.
 
 ## Edit player's state
-Admin can change the player's state. Hovering on the _Admin Controls_ panel and clicking the button _Edit Plauer_, choose the new state
-for the player and click on the _Change_ button.
+Admin can change the player's state. Hovering a game in the view for `/game-list-view` and clicking the button _Game Deatails_, from the game deatails page, click on the button _Edit Player_, a list with all the playes in the choosen game will appear, choose a player, change the sate of the playe a click the button _Change_
 as in the picture below:
 
 ![EditPlayerState](https://user-images.githubusercontent.com/44838067/228842676-8a50b5fe-821f-4f34-9be2-48bc37c95c72.PNG)
