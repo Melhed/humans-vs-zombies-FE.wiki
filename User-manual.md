@@ -2,6 +2,7 @@
 
 If a user is administrator is determined whether the user has a _hvz-admin_ role in **Keycloak**, something that only can be set in the keycloak admin console.
 ## Create a new game
+
 Admin can create a new game. Hovering on the _Admin Controls_ panel and clicking the button _create game_,
 a modal is shown as in the picture below:
 ![CreateGameView](https://user-images.githubusercontent.com/44838067/228838607-0f8da5b8-10f1-455f-bfc3-8577e999c3d0.PNG)
