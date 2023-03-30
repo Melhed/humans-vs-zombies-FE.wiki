@@ -40,7 +40,8 @@ In this modal it is possible to fill the fields and create a new misson in the d
 
 When joining a game as an administrator by clicking the button _join game_ the same as described in **Update a consisting game** one is relocated to `game-view` and the following view:
 
-<<INSERT PICTURE>>
+![AdminGameView](https://user-images.githubusercontent.com/44838067/228849226-fb1e299c-7fd8-4004-a8e0-0ca292397e9f.PNG)
+
 
 # Player
 
