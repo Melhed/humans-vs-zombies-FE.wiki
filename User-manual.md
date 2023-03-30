@@ -5,7 +5,7 @@ If a user is administrator is determined whether the user has a _hvz-admin_ role
 Admin can create a new game. Hovering on the admin control and clicking the button _create game_,
 a modal is shown as in the picture below:
 <img width="468" alt="create game" src="https://user-images.githubusercontent.com/44838067/228838607-0f8da5b8-10f1-455f-bfc3-8577e999c3d0.PNG">
-
+![CreateGameView](https://user-images.githubusercontent.com/44838067/228838607-0f8da5b8-10f1-455f-bfc3-8577e999c3d0.PNG)
 ## Update a existing game
 
 As a admin, one is able to update a game in registration state. Hovering a game in the view for `/game-list-view` and clicking the button _update game_, a 
