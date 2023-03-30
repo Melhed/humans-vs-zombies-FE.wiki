@@ -44,13 +44,6 @@ When joining a game as an administrator by clicking the button _join game_ the s
 
 The map loads the game map represented by a black square, mission markers represented by by a check mark, kills represented by a skull, squad check-ins represented by a handshake.
 
-## Join a game
-
-When joining a game as an administrator by clicking the button _join game_ the same as described in **update a existing game** one is relocated to `game-view` and the following view:
-
-![JoinGameView](https://user-images.githubusercontent.com/47214938/227974546-7da67ca4-69f2-4249-81af-64cb2e395958.JPG)
-
-The map loads the game map represented by a black square, mission markers represented by by a check mark, kills represented by a skull, squad check-ins represented by a handshake.
 
 # Player
 
