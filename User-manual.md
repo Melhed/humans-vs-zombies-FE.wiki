@@ -26,6 +26,14 @@ as in the picture below:
 
 ![EditPlayerState](https://user-images.githubusercontent.com/44838067/228842676-8a50b5fe-821f-4f34-9be2-48bc37c95c72.PNG)
 
+## Create a new mission
+Admin can craete a new mission. Hovering on the _Admin Controls_ panel and clicking the button _Add Mission_, 
+a modal is shown as in the picture below:
+
+![AddMission](https://user-images.githubusercontent.com/44838067/228847712-42d4489c-caa4-4301-bd3d-e49523d02eae.PNG)
+
+In this modal it is possible to fill the fields and create a new misson in the database with the new information by clicking the modals _Create_ button.
+
 
 
 ## Join a game
