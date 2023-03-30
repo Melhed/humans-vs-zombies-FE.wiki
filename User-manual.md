@@ -5,6 +5,7 @@ If a user is administrator is determined whether the user has a _hvz-admin_ role
 Admin can create a new game. Hovering on the _Admin Controls_ panel and clicking the button _create game_,
 a modal is shown as in the picture below:
 ![CreateGameView](https://user-images.githubusercontent.com/44838067/228838607-0f8da5b8-10f1-455f-bfc3-8577e999c3d0.PNG)
+In this modal it is possible to fill the fields and create new game in the database with the new information by clicking the modals _create_ button.
 
 ## Update a existing game
 
