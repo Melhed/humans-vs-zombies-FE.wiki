@@ -43,6 +43,11 @@ When joining a game as an administrator by clicking the button _join game_ the s
 
 The map loads the game map represented by a black square, mission markers represented by by a check mark, kills represented by a skull, squad check-ins represented by a handshake.
 
+## Rules
+Rules button will appear for all users, to read the rules click on the _Rules_ button in the navigation bar as shown in the picture below:
+
+<img width="1003" alt="rules2" src="https://user-images.githubusercontent.com/44838067/228855452-9665ebc5-0d71-4006-8078-54f559f38097.PNG">
+
 
 # Player
 
